@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "EIK Stock",
+    "slug": "eik-stock-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4f46e5"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.eik.stockmobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#4f46e5"
+      },
+      "package": "com.eik.stockmobile"
+    }
+  }
+}
